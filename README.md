@@ -1,9 +1,6 @@
 # NETWORK TRAFFIC SNIFFER
 
 A lightweight, Python-based network packet analyzer featuring a high-contrast, stylized Command Line Interface (CLI). This tool intercepts real-time network traffic, dissects IP headers, and identifies Transport Layer protocols (TCP/UDP).
-
-**Author:** Rayane/Erwxn
-
 ---
 
 ## Overview
